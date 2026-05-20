@@ -2,7 +2,7 @@
 //   stage 1 - indexing
 //  1- load the document - pdf, text //completed
 //  2- chunk the document  //completed
-//  3- generate vector embeddings
+//  3- generate vector embeddings  //completed
 //  4- store the vector embeddings  - vector database
 //  stage 2 - using the chatbot
 // 1- setup LLM
